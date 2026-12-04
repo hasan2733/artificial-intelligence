@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artificial Intelligence — Learning Path | Abid Hasan</title>
+<meta name="description" content="A structured learning path for Artificial Intelligence — from Python fundamentals to Machine Learning, Deep Learning, and Reinforcement Learning. Jupyter notebooks, study notes, research papers, datasets, and hands-on projects by Abid Hasan.">
+<style>
+  :root {
+    --navy: #0f2040; --indigo: #312e81; --blue: #2563eb; --sky: #38bdf8;
+    --ink: #1e293b; --muted: #64748b; --line: #e2e8f0; --bg: #f8fafc; --card: #ffffff;
+    --green: #16a34a; --amber: #d97706; --rose: #e11d48; --violet: #7c3aed;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.65; }
+  a { color: var(--blue); }
+
+  /* Top nav */
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(15, 32, 64, .92); backdrop-filter: blur(8px); }
+  nav .inner { max-width: 960px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 22px; }
+  nav .logo { color: #fff; font-weight: 800; letter-spacing: .4px; text-decoration: none; font-size: 1rem; white-space: nowrap; }
+  nav .logo span { color: var(--sky); }
+  nav .links { margin-left: auto; display: flex; gap: 18px; }
+  nav .links a { color: #cbd5e1; text-decoration: none; font-size: .92rem; font-weight: 600; }
+  nav .links a:hover { color: #fff; }
+
+  /* Hero */
+  header { background: linear-gradient(135deg, #0f2040 0%, #312e81 55%, #1d4ed8 100%); color: #fff; padding: 72px 20px 64px; text-align: center; }
+  header h1 { margin: 0 0 12px; font-size: 2.4rem; line-height: 1.2; letter-spacing: -.5px; }
+  header p { margin: 0 auto 26px; max-width: 660px; color: #dbeafe; font-size: 1.08rem; }
+  .badges { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+  .badge { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; font-size: .85rem; font-weight: 700; text-decoration: none; border: 1px solid rgba(255,255,255,.35); color: #fff; background: rgba(255,255,255,.12); }
+  .badge:hover { background: rgba(255,255,255,.22); }
+  .badge .star { color: #fbbf24; }
+  .btn { display: inline-block; margin: 14px 6px 0; padding: 12px 26px; border-radius: 10px; background: #fff; color: var(--navy); text-decoration: none; font-weight: 700; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+  .btn:hover { transform: translateY(-1px); }
+  .btn.ghost { background: transparent; border: 1.5px solid rgba(255,255,255,.6); color: #fff; box-shadow: none; }
+  .btn.ghost:hover { background: rgba(255,255,255,.12); }
+  .stats { display: flex; justify-content: center; gap: 36px; margin-top: 34px; flex-wrap: wrap; }
+  .stat b { display: block; font-size: 1.7rem; line-height: 1.1; }
+  .stat span { font-size: .88rem; color: #bfdbfe; }
+
+  main { max-width: 960px; margin: 0 auto; padding: 40px 20px 64px; }
+  section { margin-bottom: 8px; }
+  h2 { margin: 48px 0 6px; font-size: 1.55rem; letter-spacing: -.3px; }
+  h2 + .sub { color: var(--muted); margin: 0 0 22px; }
+  h3 { margin: 0 0 10px; font-size: 1.18rem; }
+  h3 a { color: var(--ink); text-decoration: none; }
+  h3 a:hover { color: var(--blue); }
+
+  /* Path cards */
+  .path { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .step-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px; box-shadow: 0 1px 4px rgba(15,32,64,.07); transition: transform .15s, box-shadow .15s; }
+  .step-card:hover { transform: translateY(-3px); box-shadow: 0 8px 22px rgba(15,32,64,.12); }
+  .step-card .num { display: inline-flex; width: 34px; height: 34px; border-radius: 50%; background: var(--navy); color: #fff; align-items: center; justify-content: center; font-weight: 800; margin-bottom: 12px; }
+  .step-card h3 { margin-bottom: 6px; }
+  .step-card p { margin: 0 0 12px; color: var(--muted); font-size: .96rem; }
+  .step-card .folder { font-weight: 700; }
+  .pill { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: .78rem; font-weight: 700; color: #fff; }
+  .pill.green { background: var(--green); } .pill.amber { background: var(--amber); }
+  .pill.rose { background: var(--rose); } .pill.violet { background: var(--violet); }
+  .pill.blue { background: var(--blue); }
+  .count { color: var(--muted); font-size: .85rem; margin-left: 8px; }
+
+  /* Content cards */
+  .card { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--blue); border-radius: 12px; padding: 22px 24px; margin: 16px 0; box-shadow: 0 1px 4px rgba(15,32,64,.06); }
+  .card.c-green { border-left-color: var(--green); } .card.c-amber { border-left-color: var(--amber); }
+  .card.c-rose { border-left-color: var(--rose); } .card.c-violet { border-left-color: var(--violet); }
+  .card h3 { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  ul { padding-left: 20px; margin: 8px 0 0; }
+  li { margin: 6px 0; }
+  li a { text-decoration: none; font-weight: 600; }
+  li a:hover { text-decoration: underline; }
+  code { background: #eef2f7; padding: 2px 7px; border-radius: 5px; font-size: .92em; }
+
+  /* How to use */
+  .steps { counter-reset: step; list-style: none; padding: 0; }
+  .steps li { counter-increment: step; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px 16px 58px; position: relative; margin: 12px 0; box-shadow: 0 1px 4px rgba(15,32,64,.06); }
+  .steps li::before { content: counter(step); position: absolute; left: 16px; top: 14px; width: 28px; height: 28px; border-radius: 50%; background: linear-gradient(135deg, var(--indigo), var(--blue)); color: #fff; text-align: center; line-height: 28px; font-weight: 800; font-size: .92rem; }
+
+  /* Author */
+  .author { display: flex; gap: 20px; align-items: center; background: linear-gradient(135deg, #0f2040, #312e81); color: #fff; border-radius: 16px; padding: 28px; }
+  .avatar { flex: none; width: 72px; height: 72px; border-radius: 50%; background: var(--sky); color: var(--navy); display: flex; align-items: center; justify-content: center; font-size: 1.6rem; font-weight: 800; }
+  .author h3 { color: #fff; margin-bottom: 4px; }
+  .author p { margin: 4px 0; color: #dbeafe; }
+  .author a:not(.btn) { color: #fff; font-weight: 700; }
+  .author a.btn { color: var(--navy); }
+  .author a.btn.ghost { color: #fff; }
+  .author .btn { margin: 12px 8px 0 0; padding: 9px 18px; font-size: .92rem; }
+
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 28px 20px 44px; border-top: 1px solid var(--line); }
+  footer a { text-decoration: none; font-weight: 600; }
+  @media (max-width: 640px) {
+    header h1 { font-size: 1.7rem; }
+    nav .links { display: none; }
+    .author { flex-direction: column; text-align: center; }
+    .stats { gap: 22px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="inner">
+    <a class="logo" href="#">AI <span>· Learning Path</span></a>
+    <div class="links">
+      <a href="#path">Path</a>
+      <a href="#contents">Contents</a>
+      <a href="#resources">Resources</a>
+      <a href="#howto">How to Use</a>
+      <a href="#author">Author</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <h1>Artificial Intelligence — Learning Path</h1>
+  <p>A structured learning path for Artificial Intelligence — from Python fundamentals to Machine Learning, Deep Learning, and Reinforcement Learning. Jupyter notebooks, study notes, research papers, datasets, and hands-on projects, organised in beginner-to-advanced order.</p>
+  <div class="badges">
+    <a class="badge" href="https://github.com/hasan2733/artificial-intelligence/stargazers"><span class="star">★</span> Star on GitHub</a>
+    <a class="badge" href="https://github.com/hasan2733/artificial-intelligence/blob/main/LICENSE">License: Apache 2.0</a>
+  </div>
+  <a class="btn" href="https://github.com/hasan2733/artificial-intelligence">View on GitHub</a>
+  <a class="btn ghost" href="https://github.com/hasan2733/artificial-intelligence/stargazers">★ Star this repo</a>
+  <div class="stats">
+    <div class="stat"><b>39</b><span>notebooks</span></div>
+    <div class="stat"><b>8</b><span>research papers</span></div>
+    <div class="stat"><b>60</b><span>files</span></div>
+    <div class="stat"><b>5</b><span>learning steps</span></div>
+  </div>
+</header>
+
+<main>
+  <section id="path">
+    <h2>Learning Path</h2>
+    <p class="sub">Start at Step 1 and go down — or jump straight to any folder.</p>
+    <div class="path">
+      <div class="step-card">
+        <div class="num">1</div>
+        <h3>Foundations</h3>
+        <p><span class="pill green">Beginner</span><span class="count">6 files</span></p>
+        <p>Python, NumPy, Pandas, data visualisation, PyTorch basics, gradient descent.</p>
+        <a class="folder" href="https://github.com/hasan2733/artificial-intelligence/tree/main/Notebooks/Basic">Notebooks / Basic →</a>
+      </div>
+      <div class="step-card">
+        <div class="num">2</div>
+        <h3>Machine Learning</h3>
+        <p><span class="pill amber">Intermediate</span><span class="count">18 files</span></p>
+        <p>Regression, classification, clustering, cross-validation, XGBoost, PCA, and a breast-cancer project.</p>
+        <a class="folder" href="https://github.com/hasan2733/artificial-intelligence/tree/main/Notebooks/ML">Notebooks / ML →</a>
+      </div>
+      <div class="step-card">
+        <div class="num">3</div>
+        <h3>Deep Learning</h3>
+        <p><span class="pill amber">Intermediate</span><span class="count">14 files</span></p>
+        <p>Neural networks, CNNs, RNN / LSTM, Transformers.</p>
+        <a class="folder" href="https://github.com/hasan2733/artificial-intelligence/tree/main/Notebooks/DL">Notebooks / DL →</a>
+      </div>
+      <div class="step-card">
+        <div class="num">4</div>
+        <h3>Reinforcement Learning</h3>
+        <p><span class="pill rose">Advanced</span><span class="count">4 files</span></p>
+        <p>Reinforcement learning, Q-learning, DQN.</p>
+        <a class="folder" href="https://github.com/hasan2733/artificial-intelligence/tree/main/Notebooks/Reinforcement_Learning">Notebooks / Reinforcement Learning →</a>
+      </div>
+      <div class="step-card">
+        <div class="num">5</div>
+        <h3>Projects</h3>
+        <p><span class="pill violet">Projects</span><span class="count">3 files</span></p>
+        <p>Cardiovascular disease prediction with AutoML, and a paper vs corrected pipeline comparison.</p>
+        <a class="folder" href="https://github.com/hasan2733/artificial-intelligence/tree/main/Notebooks/Implementation">Notebooks / Implementation →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contents">
+    <h2>Contents</h2>
+    <p class="sub">Everything in the repo, folder by folder.</p>
+
+    <div class="card c-green">
+      <h3>1. Foundations — <a href="https://github.com/hasan2733/artificial-intelligence/tree/main/Notebooks/Basic">Notebooks / Basic</a></h3>
+      <ul>
+        <li><code>python_basics.ipynb</code> — Python basics</li>
+        <li><code>numpy.ipynb</code> — NumPy</li>
+        <li><code>pandas.ipynb</code> — Pandas</li>
+        <li><code>matplotlib_and_seaborn_data_visualizing.ipynb</code> — data visualisation with Matplotlib and Seaborn</li>
+        <li><code>PyTorch_Basics.ipynb</code> — PyTorch basics</li>
+        <li><code>gd_VS_sdg_VS_miniBatch.ipynb</code> — gradient descent vs stochastic GD vs mini-batch GD</li>
+      </ul>
+    </div>
+
+    <div class="card c-amber">
+      <h3>2. Machine Learning — <a href="https://github.com/hasan2733/artificial-intelligence/tree/main/Notebooks/ML">Notebooks / ML</a></h3>
+      <ul>
+        <li><code>Linear_Regression.ipynb</code> — linear regression</li>
+        <li><code>Logistic_regression.ipynb</code> — logistic regression</li>
+        <li><code>Decision_tress (1).ipynb</code> — decision trees</li>
+        <li><code>K_Fold_Cross_validation.ipynb</code> — K-fold cross-validation</li>
+        <li><code>K_means_clustering.ipynb</code> and <code>K_means_clustering_exercise.ipynb</code> — K-means clustering</li>
+        <li><code>Random_Forest.ipynb</code> — random forest</li>
+        <li><code>SVM.ipynb</code> — support vector machines</li>
+        <li><code>XgbBoost.ipynb</code> — XGBoost</li>
+        <li><code>cosine_similarity.ipynb</code> — cosine similarity</li>
+        <li><code>knn.ipynb</code> and <code>knn_exercise.ipynb</code> — K-nearest neighbours</li>
+        <li><code>naive_bayes.ipynb</code> and <code>naive_bayes_exercise.ipynb</code> — naive Bayes</li>
+        <li><code>outlier_detection_using_IQR.ipynb</code> — outlier detection with IQR</li>
+        <li><a href="https://github.com/hasan2733/artificial-intelligence/blob/main/Notebooks/ML/PCA.ipynb">PCA.ipynb</a> — principal component analysis (dimensionality reduction)</li>
+        <li><code>Breast_Cancer_Logistic_Regression/</code> — breast-cancer prediction project</li>
+      </ul>
+    </div>
+
+    <div class="card c-amber">
+      <h3>3. Deep Learning — <a href="https://github.com/hasan2733/artificial-intelligence/tree/main/Notebooks/DL">Notebooks / DL</a></h3>
+      <ul>
+        <li><code>ANN/Single_Layer_Perceptron.ipynb</code> — single-layer perceptron</li>
+        <li><code>Accuracy/Confusion_matrix.ipynb</code> — accuracy and confusion matrix</li>
+        <li><code>CNN/cats_vs_dogs_simple_binary_classification_using_cnn.ipynb</code> — cats vs dogs image classification with a CNN</li>
+        <li><code>CNN/data_augmentation.ipynb</code> — data augmentation</li>
+        <li><code>CNN/Object_Detection/</code> — YOLO object detection</li>
+        <li><code>CNN/Pre_Trained_model/</code> — pre-trained models: MobileNetV2 flowers, VGG19 cats vs dogs, ImageNet labels</li>
+        <li><code>RNN/RNN_LSTM.ipynb</code> — RNN and LSTM</li>
+        <li><code>Transformer/</code> — transformer, Bangla text generator, transformer architecture diagram</li>
+      </ul>
+    </div>
+
+    <div class="card c-rose">
+      <h3>4. Reinforcement Learning — <a href="https://github.com/hasan2733/artificial-intelligence/tree/main/Notebooks/Reinforcement_Learning">Notebooks / Reinforcement Learning</a></h3>
+      <ul>
+        <li><code>Reinforcement_Learning.ipynb</code> — reinforcement learning basics</li>
+        <li><code>Q_Learnig.ipynb</code> — Q-learning</li>
+        <li><code>DQN.ipynb</code> — deep Q-network</li>
+        <li><a href="https://github.com/hasan2733/artificial-intelligence/blob/main/Notebooks/Reinforcement_Learning/Q-Learning.pdf">Q-Learning.pdf</a> — Q-learning notes (PDF)</li>
+      </ul>
+    </div>
+
+    <div class="card c-violet">
+      <h3>5. Projects — <a href="https://github.com/hasan2733/artificial-intelligence/tree/main/Notebooks/Implementation">Notebooks / Implementation</a></h3>
+      <ul>
+        <li><code>CVD_paper_vs_corrected_pipeline.ipynb</code> — cardiovascular disease: paper pipeline vs corrected pipeline</li>
+        <li><code>Cardiovascular_disease_Prediction_with_AutoML.ipynb</code> — cardiovascular disease prediction with AutoML</li>
+        <li><code>cleveland_dataset.ipynb</code> — Cleveland heart-disease dataset</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="resources">
+    <h2>Resources</h2>
+    <p class="sub">Papers, notes, datasets, assignments.</p>
+
+    <div class="card">
+      <h3>Papers — <a href="https://github.com/hasan2733/artificial-intelligence/tree/main/document/Adv_topics">document / Adv_topics</a></h3>
+      <ul>
+        <li><a href="https://github.com/hasan2733/artificial-intelligence/blob/main/document/Adv_topics/GCN.pdf">GCN.pdf</a> — Graph Convolutional Networks</li>
+        <li><a href="https://github.com/hasan2733/artificial-intelligence/blob/main/document/Adv_topics/ViT_compressed.pdf">ViT_compressed.pdf</a> — Vision Transformer</li>
+        <li><a href="https://github.com/hasan2733/artificial-intelligence/blob/main/document/Adv_topics/Latent%20Diffusion.pdf">Latent Diffusion.pdf</a> — latent diffusion models</li>
+        <li><a href="https://github.com/hasan2733/artificial-intelligence/blob/main/document/Adv_topics/Explainable%20Ai%20%28XAI%29_compressed.pdf">Explainable Ai (XAI)_compressed.pdf</a> — explainable AI</li>
+        <li><a href="https://github.com/hasan2733/artificial-intelligence/blob/main/document/Adv_topics/Advanced%20Topics%20in%20Artificial%20Intelligence_updated_compressed.pdf">Advanced Topics in Artificial Intelligence_updated_compressed.pdf</a> — advanced topics, updated</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Study Notes — <a href="https://github.com/hasan2733/artificial-intelligence/tree/main/document/My_Notes">document / My_Notes</a></h3>
+      <ul>
+        <li><code>Accuracy_Evaluation_Guide.md</code> — how to evaluate accuracy</li>
+        <li><code>transfer_learning.md</code> — transfer learning</li>
+        <li><a href="https://github.com/hasan2733/artificial-intelligence/blob/main/document/My_Notes/back_propagation_m.pdf">back_propagation_m.pdf</a> — backpropagation</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Datasets — <a href="https://github.com/hasan2733/artificial-intelligence/tree/main/Notebooks/datasets">Notebooks / datasets</a></h3>
+      <ul>
+        <li><code>diabetes.csv</code>, <code>homeprices_banglore.csv</code>, <code>salaries.csv</code> — datasets used by the notebooks</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Assignments and Homework</h3>
+      <ul>
+        <li><a href="https://github.com/hasan2733/artificial-intelligence/tree/main/document/Assignment">document / Assignment</a> — <code>AI_assignment_1_simple_simulation.ipynb</code> and <a href="https://github.com/hasan2733/artificial-intelligence/blob/main/document/Assignment/Advanced%20Topics%20in%20Artificial%20Intelligence_%20V4_compressed.pdf">Advanced Topics in Artificial Intelligence_ V4_compressed.pdf</a></li>
+        <li><a href="https://github.com/hasan2733/artificial-intelligence/tree/main/document/HW">document / HW</a> — <code>home_works_ann_single_layer_perceptron.docx</code></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="howto">
+    <h2>How to Use This Repository</h2>
+    <ol class="steps">
+      <li>Select a step from the Learning Path above.</li>
+      <li>Open the linked folder to view its contents.</li>
+      <li>Open any notebook directly in your browser, or launch it in Google Colab.</li>
+      <li>Datasets required by the notebooks are available in <a href="https://github.com/hasan2733/artificial-intelligence/tree/main/Notebooks/datasets">Notebooks / datasets</a>.</li>
+    </ol>
+  </section>
+
+  <section id="author">
+    <h2>About the Author</h2>
+    <div class="author">
+      <div class="avatar">AH</div>
+      <div>
+        <h3>Abid Hasan</h3>
+        <p>Final-year student at Southeast University, learning Artificial Intelligence through hands-on practice. This repository documents that learning journey — every notebook, note, and project here was built while studying the subject.</p>
+        <a class="btn" href="https://github.com/hasan2733">GitHub</a>
+        <a class="btn ghost" href="https://abidhasan27.me">Portfolio</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  This project is licensed under the Apache License 2.0 — see the <a href="https://github.com/hasan2733/artificial-intelligence/blob/main/LICENSE">LICENSE</a> file for details.<br>
+  This page mirrors the repository README. To make it live, add it to the repo as <code>index.html</code> and enable GitHub Pages.
+</footer>
+</body>
+</html>
