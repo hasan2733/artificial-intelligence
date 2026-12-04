@@ -3,6 +3,8 @@
 [![GitHub stars](https://img.shields.io/github/stars/hasan2733/artificial-intelligence?style=social)](https://github.com/hasan2733/artificial-intelligence/stargazers)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
+**Website:** [hasan2733.github.io/artificial-intelligence](https://hasan2733.github.io/artificial-intelligence/)
+
 A structured learning path for Artificial Intelligence — from Python
 fundamentals to Machine Learning, Deep Learning, and Reinforcement Learning.
 This repository contains Jupyter notebooks, study notes, research papers,
