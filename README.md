@@ -46,6 +46,7 @@ others discover it.
 - `knn.ipynb` and `knn_exercise.ipynb` — K-nearest neighbours
 - `naive_bayes.ipynb` and `naive_bayes_exercise.ipynb` — naive Bayes
 - `outlier_detection_using_IQR.ipynb` — outlier detection with IQR
+- `PCA.ipynb` — principal component analysis (dimensionality reduction)
 - `Breast_Cancer_Logistic_Regression/` — breast-cancer prediction project (`Breast_Cancer_LR.ipynb`, `data.csv`)
 
 ### 3. Deep Learning — [Notebooks/DL/](Notebooks/DL/)
