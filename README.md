@@ -38,7 +38,7 @@ others discover it.
 
 - `Linear_Regression.ipynb` — linear regression
 - `Logistic_regression.ipynb` — logistic regression
-- `Decision_tress (1).ipynb` — decision trees
+- `Decision_Trees.ipynb` — decision trees
 - `K_Fold_Cross_validation.ipynb` — K-fold cross-validation
 - `K_means_clustering.ipynb` and `K_means_clustering_exercise.ipynb` — K-means clustering
 - `Random_Forest.ipynb` — random forest
@@ -65,7 +65,7 @@ others discover it.
 ### 4. Reinforcement Learning — [Notebooks/Reinforcement_Learning/](Notebooks/Reinforcement_Learning/)
 
 - `Reinforcement_Learning.ipynb` — reinforcement learning basics
-- `Q_Learnig.ipynb` — Q-learning
+- `Q_Learning.ipynb` — Q-learning
 - `DQN.ipynb` — deep Q-network
 - [Q-Learning.pdf](Notebooks/Reinforcement_Learning/Q-Learning.pdf) — Q-learning notes (PDF)
 
