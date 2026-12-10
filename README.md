@@ -1,17 +1,40 @@
+<div align="center">
+
+![Artificial Intelligence — Learning Path](docs/banner.svg)
+
 # Artificial Intelligence — Learning Path
 
-[![GitHub stars](https://img.shields.io/github/stars/hasan2733/artificial-intelligence?style=social)](https://github.com/hasan2733/artificial-intelligence/stargazers)
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+### From Python foundations to Machine Learning, Deep Learning, Reinforcement Learning, and hands-on projects
 
-**Website:** [hasan2733.github.io/artificial-intelligence](https://hasan2733.github.io/artificial-intelligence/)
+[![Live Website](https://img.shields.io/badge/Live%20Website-Open%20Learning%20Path-2563eb?style=for-the-badge&logo=githubpages&logoColor=white)](https://hasan2733.github.io/artificial-intelligence/)
+[![GitHub stars](https://img.shields.io/github/stars/hasan2733/artificial-intelligence?style=for-the-badge&color=f59e0b)](https://github.com/hasan2733/artificial-intelligence/stargazers)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg?style=for-the-badge)](LICENSE)
 
-A structured learning path for Artificial Intelligence — from Python
-fundamentals to Machine Learning, Deep Learning, and Reinforcement Learning.
-This repository contains Jupyter notebooks, study notes, research papers,
-datasets, and hands-on projects, organised in beginner-to-advanced order.
+![Python](https://img.shields.io/badge/Python-Notebooks-3776AB?style=flat-square&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Labs-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-ML-16a34a?style=flat-square)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-DL-7c3aed?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-Basics-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 
-If you find this repository useful, please consider giving it a ⭐ — it helps
-others discover it.
+**🌐 Live learning path:** [hasan2733.github.io/artificial-intelligence](https://hasan2733.github.io/artificial-intelligence/)
+
+</div>
+
+> A structured, beginner-to-advanced Artificial Intelligence learning journey built through hands-on Jupyter notebooks, study notes, research papers, datasets, and projects.
+
+![AI-generated illustration of an artificial intelligence learning path — not a real photo or screenshot](images/ai-generated-ai-learning-path-illustration.svg)
+
+<p align="center"><em>AI-generated illustration — not a real photo or screenshot.</em></p>
+
+## ✨ Highlights
+
+- **Step-by-step path** — Foundations → Machine Learning → Deep Learning → Reinforcement Learning → Projects
+- **Hands-on notebooks** — Python, NumPy, Pandas, visualisation, PyTorch, regression, classification, clustering, CNNs, RNN/LSTM, Transformers, Q-learning, and DQN
+- **Real project work** — breast-cancer prediction, cardiovascular disease prediction with AutoML, and a paper vs corrected pipeline comparison
+- **Study resources** — papers, notes, datasets, assignments, and homework in one place
+- **Live website** — browse the full learning path at [hasan2733.github.io/artificial-intelligence](https://hasan2733.github.io/artificial-intelligence/)
+
+If you find this repository useful, please consider giving it a ⭐ — it helps others discover it.
 
 ## Learning Path
 
@@ -111,6 +134,26 @@ others discover it.
 3. Open any notebook directly in your browser, or launch it in Google Colab.
 4. Datasets required by the notebooks are available in [Notebooks/datasets/](Notebooks/datasets/).
 
+## Setup
+
+### Option 1 — Browser / Google Colab
+
+Open any notebook from the folders above in GitHub, or launch it in Google Colab. Datasets used by the notebooks are in [Notebooks/datasets/](Notebooks/datasets/).
+
+### Option 2 — Local Jupyter
+
+```bash
+git clone https://github.com/hasan2733/artificial-intelligence.git
+cd artificial-intelligence
+jupyter notebook
+```
+
+Install the Python libraries imported by the notebook you open (for example NumPy, Pandas, scikit-learn, PyTorch, or XGBoost) in your local environment. There is no single requirements file in this repository yet, so check the first cells of each notebook for its imports.
+
+## Contributing
+
+Issues and pull requests are welcome. Please keep notebooks runnable, explain new concepts clearly, and avoid committing large datasets or model files.
+
 ## About the Author
 
 **Abid Hasan** is a final-year student at Southeast University, learning
@@ -122,6 +165,7 @@ while studying the subject.
 
 - GitHub: [github.com/hasan2733](https://github.com/hasan2733)
 - Portfolio: [abidhasan27.me](https://abidhasan27.me)
+- LinkedIn: [linkedin.com/in/abid-hasan-592083282](https://www.linkedin.com/in/abid-hasan-592083282)
 
 ## License
 

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Artificial Intelligence Learning Path banner">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset=".55" stop-color="#1d4ed8"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+<rect width="1200" height="360" rx="28" fill="url(#g)"/>
+<g stroke="#93c5fd" stroke-opacity=".55" stroke-width="2"><path d="M850 80 L950 150 L1050 90 M850 80 L930 240 L1050 90 M950 150 L930 240 M950 150 L1080 230 M930 240 L1080 230"/></g>
+<g fill="#fff"><circle cx="850" cy="80" r="10"/><circle cx="950" cy="150" r="13"/><circle cx="1050" cy="90" r="10"/><circle cx="930" cy="240" r="11"/><circle cx="1080" cy="230" r="10"/></g>
+<text x="70" y="135" font-family="Arial, sans-serif" font-size="58" font-weight="700" fill="#ffffff">Artificial Intelligence</text>
+<text x="72" y="195" font-family="Arial, sans-serif" font-size="34" fill="#dbeafe">Learning Path</text>
+<text x="72" y="255" font-family="Arial, sans-serif" font-size="23" fill="#bfdbfe">Python • Machine Learning • Deep Learning • Projects</text>
+</svg>
