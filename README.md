@@ -37,11 +37,15 @@ others discover it.
 ### 2. Machine Learning — [Notebooks/ML/](Notebooks/ML/)
 
 - `Linear_Regression.ipynb` — linear regression
+- `Ridge_Lasso_Regression.ipynb` — Ridge (L2) and Lasso (L1) regularization
 - `Logistic_regression.ipynb` — logistic regression
 - `Decision_Trees.ipynb` — decision trees
 - `K_Fold_Cross_validation.ipynb` — K-fold cross-validation
+- `GridSearchCV.ipynb` — hyperparameter tuning with GridSearchCV
 - `K_means_clustering.ipynb` and `K_means_clustering_exercise.ipynb` — K-means clustering
+- `DBSCAN_clustering.ipynb` — DBSCAN density-based clustering
 - `Random_Forest.ipynb` — random forest
+- `AdaBoost.ipynb` — AdaBoost (adaptive boosting)
 - `SVM.ipynb` — support vector machines
 - `XgbBoost.ipynb` — XGBoost
 - `cosine_similarity.ipynb` — cosine similarity
