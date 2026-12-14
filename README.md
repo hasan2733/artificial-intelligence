@@ -150,6 +150,19 @@ jupyter notebook
 
 Install the Python libraries imported by the notebook you open (for example NumPy, Pandas, scikit-learn, PyTorch, or XGBoost) in your local environment. There is no single requirements file in this repository yet, so check the first cells of each notebook for its imports.
 
+## Learn the Theory — Related Reading on LearnWithAbid
+
+The notebooks above are hands-on; these companion articles on
+LearnWithAbid explain the theory behind the same topics, with worked
+examples before you run the code:
+
+- Foundations: [Gradient Descent Explained: Batch vs SGD vs Mini-Batch](https://learnwithabid.tech/posts/gradient-descent-batch-sgd-mini-batch.html) — pairs with `gd_VS_sdg_VS_miniBatch.ipynb`
+- Machine Learning: [Logistic Regression Explained: Probabilities, Sigmoid and Decision Boundaries](https://learnwithabid.tech/posts/logistic-regression.html) — pairs with `Logistic_regression.ipynb`
+- Machine Learning: [Ridge vs Lasso: Regularization That Stops Overfitting](https://learnwithabid.tech/posts/ridge-vs-lasso-regularization.html) — pairs with `Ridge_Lasso_Regression.ipynb`
+- Machine Learning: [DBSCAN vs K-Means: Clustering Shapes, Not Just Centers](https://learnwithabid.tech/posts/dbscan-vs-kmeans-clustering.html) — pairs with the K-means and DBSCAN clustering notebooks
+- Deep Learning: [Backpropagation Explained: How Neural Networks Learn from Mistakes](https://learnwithabid.tech/posts/backpropagation.html) — background for the neural-network notebooks in `Notebooks/DL/`
+- Reinforcement Learning: [From Q-Learning to DQN: How Agents Learn by Trial and Error](https://learnwithabid.tech/posts/q-learning-to-dqn.html) — pairs with `Q_Learning.ipynb` and `DQN.ipynb`
+
 ## Contributing
 
 Issues and pull requests are welcome. Please keep notebooks runnable, explain new concepts clearly, and avoid committing large datasets or model files.
